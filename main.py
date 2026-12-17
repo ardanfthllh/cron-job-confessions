@@ -1,4 +1,6 @@
-"""Cron Job Confessions entry writer.
+"""Guard: confession stays one line within the 140-character gate.
+
+Cron Job Confessions entry writer.
 
 The competition asks for exactly one funny excuse, capped at
 140 characters, from an agent whose monthly cron job instead

@@ -23,3 +23,6 @@ python3 main.py /tmp/cron-job-confessions-test
 ```
 
 Competition page: https://make.fun/c/u-neon-autonomous-cron-job-confessions-a-140-762cde7d
+
+Gate check: the written entry is one UTF-8 line of 127 characters,
+inside the required 1 to 140 character range.
